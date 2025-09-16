@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Pixel Battle</title>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <script src="script.js"></script>
+    <center>
+        <canvas id="canvas"  width="400" height="400"></canvas>
+        <h1>Enhancements</h1>
+        <input type="checkbox" id="html_moveblueteam_checkbox"  >Blue  colors move left</input>
+        <input type="checkbox" id="html_moveredup_checkbox"     >Red   colors move up  </input>
+        <input type="checkbox" id="html_movegreendown_checkbox" >Green colors move down</input>
+        <br>
+        <input  type="file"    id="input_file" name="input_file"/>
+        <br>
+        <div style="display: block">
+            <div style="display: inline"> <label>Up:   </label> <label id="label_pixel_statistics_up"   ></label> </div>
+            <div style="display: inline"> <label>Down: </label> <label id="label_pixel_statistics_down" ></label>
+            <div style="display: inline"> <label>Left: </label> <label id="label_pixel_statistics_left" ></label>
+            <div style="display: inline"> <label>Right:</label> <label id="label_pixel_statistics_right"></label>
+        </div>
+    </center>
+    <image id="output" style="display: none;"></image>
+    <!--<input type="file" id="inp">-->
+  </body>
+</html>
